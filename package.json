@@ -1,0 +1,17 @@
+{
+  "name": "llm-api-pricing-and-cache-math",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript formulas for blended LLM API token cost, prompt caching ROI, and multi-provider routing.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "homepage": "https://aipricechart.com",
+  "repository": "https://github.com/usoftglobal/llm-api-pricing-and-cache-math",
+  "keywords": [
+    "llm",
+    "ai-pricing",
+    "prompt-caching",
+    "finops",
+    "typescript"
+  ]
+}
