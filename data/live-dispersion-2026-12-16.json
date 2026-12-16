@@ -1,0 +1,756 @@
+{
+  "captured_at": "2026-12-16",
+  "source": "https://aipricechart.com/models",
+  "unit": "USD per 1M tokens (default tier, fresh offers)",
+  "offers": [
+    {
+      "model": "claude-sonnet-4.5",
+      "provider": "anthropic",
+      "input_per_1m_usd": 3.0,
+      "output_per_1m_usd": 15.0,
+      "cache_read_per_1m_usd": 0.3
+    },
+    {
+      "model": "claude-sonnet-4.5",
+      "provider": "aws-bedrock",
+      "input_per_1m_usd": 3.0,
+      "output_per_1m_usd": 15.0,
+      "cache_read_per_1m_usd": 0.3
+    },
+    {
+      "model": "claude-sonnet-4.5",
+      "provider": "google-vertex-ai",
+      "input_per_1m_usd": 3.0,
+      "output_per_1m_usd": 15.0,
+      "cache_read_per_1m_usd": 0.3
+    },
+    {
+      "model": "claude-sonnet-4.5",
+      "provider": "openrouter",
+      "input_per_1m_usd": 3.0,
+      "output_per_1m_usd": 15.0,
+      "cache_read_per_1m_usd": 0.3
+    },
+    {
+      "model": "claude-sonnet-4.5",
+      "provider": "vercel",
+      "input_per_1m_usd": 3.0,
+      "output_per_1m_usd": 15.0,
+      "cache_read_per_1m_usd": 0.3
+    },
+    {
+      "model": "deepseek-r1",
+      "provider": "deepinfra",
+      "input_per_1m_usd": 0.5,
+      "output_per_1m_usd": 2.15,
+      "cache_read_per_1m_usd": 0.35
+    },
+    {
+      "model": "deepseek-r1",
+      "provider": "openrouter",
+      "input_per_1m_usd": 0.5,
+      "output_per_1m_usd": 2.15,
+      "cache_read_per_1m_usd": 0.35
+    },
+    {
+      "model": "deepseek-r1",
+      "provider": "siliconflow",
+      "input_per_1m_usd": 0.5,
+      "output_per_1m_usd": 2.18,
+      "cache_read_per_1m_usd": 0.5
+    },
+    {
+      "model": "deepseek-r1",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.55,
+      "output_per_1m_usd": 2.19,
+      "cache_read_per_1m_usd": 0.14
+    },
+    {
+      "model": "deepseek-r1",
+      "provider": "qwen",
+      "input_per_1m_usd": 0.5969,
+      "output_per_1m_usd": 2.3874,
+      "cache_read_per_1m_usd": 0.5969
+    },
+    {
+      "model": "deepseek-r1",
+      "provider": "novita",
+      "input_per_1m_usd": 0.7,
+      "output_per_1m_usd": 2.5,
+      "cache_read_per_1m_usd": 0.7
+    },
+    {
+      "model": "deepseek-r1",
+      "provider": "featherless-ai",
+      "input_per_1m_usd": 1.0,
+      "output_per_1m_usd": 2.625,
+      "cache_read_per_1m_usd": 0.02
+    },
+    {
+      "model": "deepseek-r1",
+      "provider": "aws-bedrock",
+      "input_per_1m_usd": 1.35,
+      "output_per_1m_usd": 5.4,
+      "cache_read_per_1m_usd": 1.35
+    },
+    {
+      "model": "deepseek-r1",
+      "provider": "vercel",
+      "input_per_1m_usd": 1.35,
+      "output_per_1m_usd": 5.4,
+      "cache_read_per_1m_usd": 1.35
+    },
+    {
+      "model": "deepseek-r1",
+      "provider": "fireworks-ai",
+      "input_per_1m_usd": 3.0,
+      "output_per_1m_usd": 8.0,
+      "cache_read_per_1m_usd": 3.0
+    },
+    {
+      "model": "deepseek-r1",
+      "provider": "together-ai",
+      "input_per_1m_usd": 3.0,
+      "output_per_1m_usd": 7.0,
+      "cache_read_per_1m_usd": 3.0
+    },
+    {
+      "model": "deepseek-v3.2",
+      "provider": "bytedance",
+      "input_per_1m_usd": 0.0,
+      "output_per_1m_usd": 0.0,
+      "cache_read_per_1m_usd": 0.0
+    },
+    {
+      "model": "deepseek-v3.2",
+      "provider": "deepinfra",
+      "input_per_1m_usd": 0.26,
+      "output_per_1m_usd": 0.38,
+      "cache_read_per_1m_usd": 0.13
+    },
+    {
+      "model": "deepseek-v3.2",
+      "provider": "siliconflow",
+      "input_per_1m_usd": 0.27,
+      "output_per_1m_usd": 0.42,
+      "cache_read_per_1m_usd": 0.135
+    },
+    {
+      "model": "deepseek-v3.2",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.28,
+      "output_per_1m_usd": 0.4,
+      "cache_read_per_1m_usd": 0.028
+    },
+    {
+      "model": "deepseek-v3.2",
+      "provider": "openrouter",
+      "input_per_1m_usd": 0.28,
+      "output_per_1m_usd": 0.42,
+      "cache_read_per_1m_usd": 0.028
+    },
+    {
+      "model": "deepseek-v3.2",
+      "provider": "qwen",
+      "input_per_1m_usd": 0.2984,
+      "output_per_1m_usd": 0.4476,
+      "cache_read_per_1m_usd": 0.2984
+    },
+    {
+      "model": "deepseek-v3.2",
+      "provider": "fireworks-ai",
+      "input_per_1m_usd": 0.56,
+      "output_per_1m_usd": 1.68,
+      "cache_read_per_1m_usd": 0.56
+    },
+    {
+      "model": "deepseek-v3.2",
+      "provider": "azure-ai-foundry",
+      "input_per_1m_usd": 0.58,
+      "output_per_1m_usd": 1.68,
+      "cache_read_per_1m_usd": 0.58
+    },
+    {
+      "model": "deepseek-v3.2",
+      "provider": "vercel",
+      "input_per_1m_usd": 0.62,
+      "output_per_1m_usd": 1.85,
+      "cache_read_per_1m_usd": 0.62
+    },
+    {
+      "model": "deepseek-v3.2",
+      "provider": "aws-bedrock",
+      "input_per_1m_usd": 0.74,
+      "output_per_1m_usd": 2.22,
+      "cache_read_per_1m_usd": 0.74
+    },
+    {
+      "model": "deepseek-v3.2",
+      "provider": "featherless-ai",
+      "input_per_1m_usd": 0.9,
+      "output_per_1m_usd": 1.6,
+      "cache_read_per_1m_usd": 0.1
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "openrouter",
+      "input_per_1m_usd": 0.05,
+      "output_per_1m_usd": 0.48,
+      "cache_read_per_1m_usd": 0.018
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "featherless-ai",
+      "input_per_1m_usd": 0.07,
+      "output_per_1m_usd": 0.42,
+      "cache_read_per_1m_usd": 0.0028
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "cloudflare-workers-ai",
+      "input_per_1m_usd": 0.075,
+      "output_per_1m_usd": 0.3,
+      "cache_read_per_1m_usd": 0.003
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "opencode-zen",
+      "input_per_1m_usd": 0.12,
+      "output_per_1m_usd": 0.48,
+      "cache_read_per_1m_usd": 0.0024
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "coreweave",
+      "input_per_1m_usd": 0.13,
+      "output_per_1m_usd": 0.59,
+      "cache_read_per_1m_usd": 0.002
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "deepinfra",
+      "input_per_1m_usd": 0.14,
+      "output_per_1m_usd": 0.42,
+      "cache_read_per_1m_usd": 0.0042
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "hyperbolic",
+      "input_per_1m_usd": 0.14,
+      "output_per_1m_usd": 0.56,
+      "cache_read_per_1m_usd": 0.0028
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "bytedance",
+      "input_per_1m_usd": 0.1497,
+      "output_per_1m_usd": 0.5989,
+      "cache_read_per_1m_usd": 0.003
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "fireworks-ai",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "cache_read_per_1m_usd": 0.003
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "minimax",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "cache_read_per_1m_usd": 0.003
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "tencent",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "cache_read_per_1m_usd": 0.003
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "qwen",
+      "input_per_1m_usd": 0.18,
+      "output_per_1m_usd": 0.72,
+      "cache_read_per_1m_usd": 0.0036
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "cohere",
+      "input_per_1m_usd": 0.195,
+      "output_per_1m_usd": 0.66,
+      "cache_read_per_1m_usd": 0.003
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "digitalocean",
+      "input_per_1m_usd": 0.195,
+      "output_per_1m_usd": 0.78,
+      "cache_read_per_1m_usd": 0.0039
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "crusoe",
+      "input_per_1m_usd": 0.2117,
+      "output_per_1m_usd": 0.876,
+      "cache_read_per_1m_usd": 0.0051
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "azure-ai-foundry",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "cache_read_per_1m_usd": 0.006
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "baseten",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "cache_read_per_1m_usd": 0.007
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "cache_read_per_1m_usd": 0.006
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "google-vertex-ai",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "cache_read_per_1m_usd": 0.03
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "mistralai",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "cache_read_per_1m_usd": 0.007
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "modal",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "cache_read_per_1m_usd": 0.03
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "nebius",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "cache_read_per_1m_usd": 0.006
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "novita",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "cache_read_per_1m_usd": 0.006
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "parasail",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "cache_read_per_1m_usd": 0.006
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "siliconflow",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "cache_read_per_1m_usd": 0.006
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "together-ai",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "cache_read_per_1m_usd": 0.006
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "provider": "vercel",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "cache_read_per_1m_usd": 0.007
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "provider": "deepinfra",
+      "input_per_1m_usd": 1.25,
+      "output_per_1m_usd": 10.0,
+      "cache_read_per_1m_usd": 1.25
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "provider": "google",
+      "input_per_1m_usd": 1.25,
+      "output_per_1m_usd": 10.0,
+      "cache_read_per_1m_usd": 0.125
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "provider": "google-vertex-ai",
+      "input_per_1m_usd": 1.25,
+      "output_per_1m_usd": 10.0,
+      "cache_read_per_1m_usd": 0.125
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "provider": "vercel",
+      "input_per_1m_usd": 1.25,
+      "output_per_1m_usd": 10.0,
+      "cache_read_per_1m_usd": 0.125
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "openrouter",
+      "input_per_1m_usd": 0.0697,
+      "output_per_1m_usd": 1.4,
+      "cache_read_per_1m_usd": 0.0689
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "cohere",
+      "input_per_1m_usd": 0.5,
+      "output_per_1m_usd": 3.5,
+      "cache_read_per_1m_usd": 0.1
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "cloudflare-workers-ai",
+      "input_per_1m_usd": 0.56,
+      "output_per_1m_usd": 1.76,
+      "cache_read_per_1m_usd": 0.104
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "opencode-zen",
+      "input_per_1m_usd": 0.56,
+      "output_per_1m_usd": 1.76,
+      "cache_read_per_1m_usd": 0.104
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "deepinfra",
+      "input_per_1m_usd": 0.5625,
+      "output_per_1m_usd": 2.5,
+      "cache_read_per_1m_usd": 0.125
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "fireworks-ai",
+      "input_per_1m_usd": 0.7,
+      "output_per_1m_usd": 2.2,
+      "cache_read_per_1m_usd": 0.13
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "siliconflow",
+      "input_per_1m_usd": 0.7,
+      "output_per_1m_usd": 1.9,
+      "cache_read_per_1m_usd": 0.13
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "coreweave",
+      "input_per_1m_usd": 0.75,
+      "output_per_1m_usd": 3.0,
+      "cache_read_per_1m_usd": 0.19
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "digitalocean",
+      "input_per_1m_usd": 0.91,
+      "output_per_1m_usd": 2.86,
+      "cache_read_per_1m_usd": 0.169
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "crusoe",
+      "input_per_1m_usd": 1.19,
+      "output_per_1m_usd": 3.74,
+      "cache_read_per_1m_usd": 0.221
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "qwen",
+      "input_per_1m_usd": 1.19,
+      "output_per_1m_usd": 3.74,
+      "cache_read_per_1m_usd": 0.238
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "friendli",
+      "input_per_1m_usd": 1.26,
+      "output_per_1m_usd": 3.96,
+      "cache_read_per_1m_usd": 0.234
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "together-ai",
+      "input_per_1m_usd": 1.26,
+      "output_per_1m_usd": 3.96,
+      "cache_read_per_1m_usd": 0.234
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "baseten",
+      "input_per_1m_usd": 1.4,
+      "output_per_1m_usd": 4.4,
+      "cache_read_per_1m_usd": 0.14
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "featherless-ai",
+      "input_per_1m_usd": 1.4,
+      "output_per_1m_usd": 4.4,
+      "cache_read_per_1m_usd": 0.26
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "mistralai",
+      "input_per_1m_usd": 1.4,
+      "output_per_1m_usd": 4.4,
+      "cache_read_per_1m_usd": 0.14
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "modal",
+      "input_per_1m_usd": 1.4,
+      "output_per_1m_usd": 4.4,
+      "cache_read_per_1m_usd": 0.26
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "nebius",
+      "input_per_1m_usd": 1.4,
+      "output_per_1m_usd": 4.4,
+      "cache_read_per_1m_usd": 0.26
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "novita",
+      "input_per_1m_usd": 1.4,
+      "output_per_1m_usd": 4.4,
+      "cache_read_per_1m_usd": 0.26
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "parasail",
+      "input_per_1m_usd": 1.4,
+      "output_per_1m_usd": 4.4,
+      "cache_read_per_1m_usd": 0.26
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "tencent",
+      "input_per_1m_usd": 1.4,
+      "output_per_1m_usd": 4.4,
+      "cache_read_per_1m_usd": 0.26
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "vercel",
+      "input_per_1m_usd": 1.4,
+      "output_per_1m_usd": 4.4,
+      "cache_read_per_1m_usd": 0.14
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "z-ai",
+      "input_per_1m_usd": 1.4,
+      "output_per_1m_usd": 4.4,
+      "cache_read_per_1m_usd": 0.26
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "aws-bedrock",
+      "input_per_1m_usd": 1.68,
+      "output_per_1m_usd": 5.28,
+      "cache_read_per_1m_usd": 0.312
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "azure-ai-foundry",
+      "input_per_1m_usd": 1.75,
+      "output_per_1m_usd": 5.5,
+      "cache_read_per_1m_usd": 0.325
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "sambanova",
+      "input_per_1m_usd": 2.8,
+      "output_per_1m_usd": 8.8,
+      "cache_read_per_1m_usd": 0.14
+    },
+    {
+      "model": "gpt-4o",
+      "provider": "openai",
+      "input_per_1m_usd": 2.5,
+      "output_per_1m_usd": 10.0,
+      "cache_read_per_1m_usd": 1.25
+    },
+    {
+      "model": "gpt-4o",
+      "provider": "openrouter",
+      "input_per_1m_usd": 2.5,
+      "output_per_1m_usd": 10.0,
+      "cache_read_per_1m_usd": 1.25
+    },
+    {
+      "model": "gpt-4o",
+      "provider": "vercel",
+      "input_per_1m_usd": 2.5,
+      "output_per_1m_usd": 10.0,
+      "cache_read_per_1m_usd": 1.25
+    },
+    {
+      "model": "gpt-4o",
+      "provider": "azure-ai-foundry",
+      "input_per_1m_usd": 2.75,
+      "output_per_1m_usd": 11.0,
+      "cache_read_per_1m_usd": 1.375
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "coreweave",
+      "input_per_1m_usd": 0.03,
+      "output_per_1m_usd": 0.17,
+      "cache_read_per_1m_usd": 0.03
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "deepinfra",
+      "input_per_1m_usd": 0.037,
+      "output_per_1m_usd": 0.17,
+      "cache_read_per_1m_usd": 0.0185
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "crusoe",
+      "input_per_1m_usd": 0.05,
+      "output_per_1m_usd": 0.25,
+      "cache_read_per_1m_usd": 0.05
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "siliconflow",
+      "input_per_1m_usd": 0.05,
+      "output_per_1m_usd": 0.45,
+      "cache_read_per_1m_usd": 0.05
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "digitalocean",
+      "input_per_1m_usd": 0.06,
+      "output_per_1m_usd": 0.42,
+      "cache_read_per_1m_usd": 0.012
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "google-vertex-ai",
+      "input_per_1m_usd": 0.09,
+      "output_per_1m_usd": 0.36,
+      "cache_read_per_1m_usd": 0.09
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "openrouter",
+      "input_per_1m_usd": 0.09,
+      "output_per_1m_usd": 0.36,
+      "cache_read_per_1m_usd": 0.09
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "baseten",
+      "input_per_1m_usd": 0.1,
+      "output_per_1m_usd": 0.5,
+      "cache_read_per_1m_usd": 0.1
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "parasail",
+      "input_per_1m_usd": 0.1,
+      "output_per_1m_usd": 0.75,
+      "cache_read_per_1m_usd": 0.055
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "vercel",
+      "input_per_1m_usd": 0.1,
+      "output_per_1m_usd": 0.5,
+      "cache_read_per_1m_usd": 0.1
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "sambanova",
+      "input_per_1m_usd": 0.14,
+      "output_per_1m_usd": 0.95,
+      "cache_read_per_1m_usd": 0.14
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "aws-bedrock",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "cache_read_per_1m_usd": 0.15
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "azure-ai-foundry",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "cache_read_per_1m_usd": 0.15
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "fireworks-ai",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "cache_read_per_1m_usd": 0.015
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "nebius",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "cache_read_per_1m_usd": 0.1
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "together-ai",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "cache_read_per_1m_usd": 0.15
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "groq",
+      "input_per_1m_usd": 0.33,
+      "output_per_1m_usd": 0.71,
+      "cache_read_per_1m_usd": 0.17
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "cerebras",
+      "input_per_1m_usd": 0.35,
+      "output_per_1m_usd": 0.75,
+      "cache_read_per_1m_usd": 0.35
+    },
+    {
+      "model": "gpt-oss-120b",
+      "provider": "cloudflare-workers-ai",
+      "input_per_1m_usd": 0.35,
+      "output_per_1m_usd": 0.75,
+      "cache_read_per_1m_usd": 0.35
+    }
+  ]
+}
